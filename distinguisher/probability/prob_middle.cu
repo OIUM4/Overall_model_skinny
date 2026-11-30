@@ -9,8 +9,8 @@ using namespace std;
 
 __constant__ int versions[6][3]={{64,64,32},{64,128,36},{64,192,40},{128,128,40},{128,256,48},{128,384,56}};
 
-__constant__ int N2=1024*8;
-int hN2=1024*8;
+__constant__ int N2=1024*32;
+int hN2=1024*32;
 
 /***test for 18r skinny-64-128***/
 /*
